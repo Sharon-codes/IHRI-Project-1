@@ -1,0 +1,39 @@
+=================================================================
+OP Deep Structure -- Phase 3: Graph Validation (NetworkX)
+=================================================================
+
+[GRAPH] Graph Construction:
+  Nodes loaded: 53,959
+  Edges loaded: 452,162
+
+[STATS] Graph Statistics:
+  Total nodes          : 54,345
+  Total edges          : 452,162
+  Weakly connected components: 23,922
+
+[TOP10] Top 10 Actors by Out-Degree (most active caregivers):
+   1. actor_id=22713  role=Caregiver  out_degree=482
+   2. actor_id=88981  role=Caregiver  out_degree=341
+   3. actor_id=71033  role=Caregiver  out_degree=323
+   4. actor_id=53913  role=Caregiver  out_degree=284
+   5. actor_id=32221  role=Caregiver  out_degree=283
+   6. actor_id=26642  role=Caregiver  out_degree=269
+   7. actor_id=60602  role=Caregiver  out_degree=252
+   8. actor_id=24834  role=Caregiver  out_degree=224
+   9. actor_id=98628  role=Caregiver  out_degree=220
+  10. actor_id=28426  role=Caregiver  out_degree=215
+
+[TOP10] Top 10 Intents by In-Degree (most-responded-to orders):
+   1. intent_id=INTENT_e7a876ec  protocol='Midazolam'  in_degree=222
+   2. intent_id=INTENT_85fa79f2  protocol='Hydrocortisone Na Succ.'  in_degree=221
+   3. intent_id=INTENT_18a8c0c1  protocol='Potassium Chloride'  in_degree=221
+   4. intent_id=INTENT_d79015f6  protocol='Sterile Water'  in_degree=221
+   5. intent_id=INTENT_8df869c0  protocol='Potassium Chloride'  in_degree=221
+   6. intent_id=INTENT_13ce79bc  protocol='Sterile Water'  in_degree=221
+   7. intent_id=INTENT_9f123a29  protocol='CefePIME'  in_degree=220
+   8. intent_id=INTENT_e65d32ba  protocol='0.9% Sodium Chloride (Mini Bag Plus)'  in_degree=220
+   9. intent_id=INTENT_2af96f56  protocol='Amiodarone'  in_degree=219
+  10. intent_id=INTENT_752dcb5c  protocol='5% Dextrose (EXCEL BAG)'  in_degree=219
+
+[WARN] Orphaned nodes (zero edges): 23,919
+    Sample orphans: ['444', '1016', '1135', '1172', '1353']

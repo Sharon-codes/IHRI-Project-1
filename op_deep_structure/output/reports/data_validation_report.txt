@@ -1,0 +1,269 @@
+======================================================================
+OP Deep Structure -- Data Validation Report
+Data directory : C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\op_deep_structure\data\mimic-iv-demo
+======================================================================
+
+
+[FILES] Discovered in C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\op_deep_structure\data\mimic-iv-demo (32 CSVs total):
+  admissions.csv                                 46.3 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\admissions.csv
+  caregiver.csv                                  89.0 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\icu\caregiver.csv
+  chartevents.csv                             63184.6 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\icu\chartevents.csv
+  d_hcpcs.csv                                  3252.5 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\d_hcpcs.csv
+  d_icd_diagnoses.csv                          8642.1 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\d_icd_diagnoses.csv
+  d_icd_procedures.csv                         7168.7 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\d_icd_procedures.csv
+  d_items.csv                                   360.0 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\icu\d_items.csv
+  d_labitems.csv                                 62.1 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\d_labitems.csv
+  datetimeevents.csv                           1630.6 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\icu\datetimeevents.csv
+  demo_subject_id.csv                             0.9 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\demo_subject_id.csv
+  diagnoses_icd.csv                             125.6 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\diagnoses_icd.csv
+  drgcodes.csv                                   31.9 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\drgcodes.csv
+  emar.csv                                     5113.4 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\emar.csv
+  emar_detail.csv                              7067.8 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\emar_detail.csv
+  hcpcsevents.csv                                 3.8 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\hcpcsevents.csv
+  icustays.csv                                   21.8 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\icu\icustays.csv
+  ingredientevents.csv                         4380.1 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\icu\ingredientevents.csv
+  inputevents.csv                              5218.1 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\icu\inputevents.csv
+  labevents.csv                               11977.7 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\labevents.csv
+  microbiologyevents.csv                        638.8 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\microbiologyevents.csv
+  omr.csv                                       119.5 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\omr.csv
+  outputevents.csv                              789.0 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\icu\outputevents.csv
+  patients.csv                                    3.5 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\patients.csv
+  pharmacy.csv                                 3312.8 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\pharmacy.csv
+  poe.csv                                      4337.4 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\poe.csv
+  poe_detail.csv                                230.5 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\poe_detail.csv
+  prescriptions.csv                            3053.6 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\prescriptions.csv
+  procedureevents.csv                           267.5 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\icu\procedureevents.csv
+  procedures_icd.csv                             28.1 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\procedures_icd.csv
+  provider.csv                                  276.9 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\provider.csv
+  services.csv                                   13.9 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\services.csv
+  transfers.csv                                  99.6 KB   ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\transfers.csv
+
+
+[CHECK] Required File Check:
+  [OK]  FOUND   : caregiver.csv  ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\icu\caregiver.csv
+  [OK]  FOUND   : prescriptions.csv  ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\prescriptions.csv
+  [OK]  FOUND   : inputevents.csv  ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\icu\inputevents.csv
+  [OK]  FOUND   : icustays.csv  ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\icu\icustays.csv
+  [OK]  FOUND   : patients.csv  ->  C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\patients.csv
+
+
+[DETAIL] Validation of Present Required Files:
+------------------------------------------------------------
+FILE: caregiver.csv
+  Full path   : C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\icu\caregiver.csv
+  Size        : 89.0 KB
+  Rows        : 15,468
+  Columns (1): ['caregiver_id']
+  Null counts :
+caregiver_id    0
+  Data types  :
+caregiver_id    int64
+  Sample (3 rows):
+   caregiver_id
+0           444
+1          1016
+2          1135
+------------------------------------------------------------
+FILE: prescriptions.csv
+  Full path   : C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\prescriptions.csv
+  Size        : 3053.6 KB
+  Rows        : 18,087
+  Columns (21): ['subject_id', 'hadm_id', 'pharmacy_id', 'poe_id', 'poe_seq', 'order_provider_id', 'starttime', 'stoptime', 'drug_type', 'drug', 'formulary_drug_cd', 'gsn', 'ndc', 'prod_strength', 'form_rx', 'dose_val_rx', 'dose_unit_rx', 'form_val_disp', 'form_unit_disp', 'doses_per_24_hrs', 'route']
+  Null counts :
+subject_id               0
+hadm_id                  0
+pharmacy_id              0
+poe_id                 118
+poe_seq                118
+order_provider_id       94
+starttime                0
+stoptime                14
+drug_type                0
+drug                     0
+formulary_drug_cd       12
+gsn                   2519
+ndc                     21
+prod_strength            9
+form_rx              18075
+dose_val_rx              9
+dose_unit_rx             9
+form_val_disp            9
+form_unit_disp           9
+doses_per_24_hrs      7383
+route                    6
+  Data types  :
+subject_id             int64
+hadm_id                int64
+pharmacy_id            int64
+poe_id                   str
+poe_seq              float64
+order_provider_id        str
+starttime                str
+stoptime                 str
+drug_type                str
+drug                     str
+formulary_drug_cd        str
+gsn                      str
+ndc                  float64
+prod_strength            str
+form_rx                  str
+dose_val_rx              str
+dose_unit_rx             str
+form_val_disp            str
+form_unit_disp           str
+doses_per_24_hrs     float64
+route                    str
+  Sample (3 rows):
+   subject_id   hadm_id  pharmacy_id poe_id  poe_seq order_provider_id            starttime stoptime drug_type              drug formulary_drug_cd  gsn  ndc prod_strength form_rx dose_val_rx dose_unit_rx form_val_disp form_unit_disp  doses_per_24_hrs route
+0    10027602  28166872     27168639    NaN      NaN               NaN  2201-10-30 12:00:00      NaN      MAIN  Fentanyl Citrate            FENT2I  NaN  NaN           NaN     NaN         NaN          NaN           NaN            NaN               NaN   NaN
+1    10027602  28166872     40720238    NaN      NaN               NaN  2201-10-30 12:00:00      NaN      MAIN  Fentanyl Citrate            FENT2I  NaN  NaN           NaN     NaN         NaN          NaN           NaN            NaN               NaN   NaN
+2    10027602  28166872     62845687    NaN      NaN               NaN  2201-10-31 12:00:00      NaN      MAIN         Lorazepam            LORA2I  NaN  NaN           NaN     NaN         NaN          NaN           NaN            NaN               NaN   NaN
+------------------------------------------------------------
+FILE: inputevents.csv
+  Full path   : C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\icu\inputevents.csv
+  Size        : 5218.1 KB
+  Rows        : 20,404
+  Columns (26): ['subject_id', 'hadm_id', 'stay_id', 'caregiver_id', 'starttime', 'endtime', 'storetime', 'itemid', 'amount', 'amountuom', 'rate', 'rateuom', 'orderid', 'linkorderid', 'ordercategoryname', 'secondaryordercategoryname', 'ordercomponenttypedescription', 'ordercategorydescription', 'patientweight', 'totalamount', 'totalamountuom', 'isopenbag', 'continueinnextdept', 'statusdescription', 'originalamount', 'originalrate']
+  Null counts :
+subject_id                          0
+hadm_id                             0
+stay_id                             0
+caregiver_id                        0
+starttime                           0
+endtime                             0
+storetime                           0
+itemid                              0
+amount                              0
+amountuom                           0
+rate                             9366
+rateuom                          9366
+orderid                             0
+linkorderid                         0
+ordercategoryname                   0
+secondaryordercategoryname       6260
+ordercomponenttypedescription       0
+ordercategorydescription            0
+patientweight                       0
+totalamount                      3314
+totalamountuom                   3312
+isopenbag                           0
+continueinnextdept                  0
+statusdescription                   0
+originalamount                      0
+originalrate                        0
+  Data types  :
+subject_id                         int64
+hadm_id                            int64
+stay_id                            int64
+caregiver_id                       int64
+starttime                            str
+endtime                              str
+storetime                            str
+itemid                             int64
+amount                           float64
+amountuom                            str
+rate                             float64
+rateuom                              str
+orderid                            int64
+linkorderid                        int64
+ordercategoryname                    str
+secondaryordercategoryname           str
+ordercomponenttypedescription        str
+ordercategorydescription             str
+patientweight                    float64
+totalamount                      float64
+totalamountuom                       str
+isopenbag                          int64
+continueinnextdept                 int64
+statusdescription                    str
+originalamount                   float64
+originalrate                     float64
+  Sample (3 rows):
+   subject_id   hadm_id   stay_id  caregiver_id            starttime              endtime            storetime  itemid  amount amountuom  rate rateuom  orderid  linkorderid    ordercategoryname secondaryordercategoryname ordercomponenttypedescription ordercategorydescription  patientweight  totalamount totalamountuom  isopenbag  continueinnextdept statusdescription  originalamount  originalrate
+0    10005817  20626031  32604416          4793  2132-12-16 19:50:00  2132-12-16 19:51:00  2132-12-16 19:50:00  225798     1.0      dose   NaN     NaN  3316866      3316866  08-Antibiotics (IV)   02-Fluids (Crystalloids)          Main order parameter                Drug Push           91.0        500.0             ml          0                   0   FinishedRunning             1.0           1.0
+1    10005817  20626031  32604416         92805  2132-12-15 20:15:00  2132-12-15 20:16:00  2132-12-15 20:11:00  225798     1.0      dose   NaN     NaN  8515923      8515923  08-Antibiotics (IV)   02-Fluids (Crystalloids)          Main order parameter                Drug Push           91.0        500.0             ml          0                   0   FinishedRunning             1.0           1.0
+2    10005817  20626031  32604416         20310  2132-12-17 09:15:00  2132-12-17 09:16:00  2132-12-17 09:28:00  225798     1.0      dose   NaN     NaN  8912103      8912103  08-Antibiotics (IV)   02-Fluids (Crystalloids)          Main order parameter                Drug Push           91.0        500.0             ml          0                   0   FinishedRunning             1.0           1.0
+------------------------------------------------------------
+FILE: icustays.csv
+  Full path   : C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\icu\icustays.csv
+  Size        : 21.8 KB
+  Rows        : 140
+  Columns (8): ['subject_id', 'hadm_id', 'stay_id', 'first_careunit', 'last_careunit', 'intime', 'outtime', 'los']
+  Null counts :
+subject_id        0
+hadm_id           0
+stay_id           0
+first_careunit    0
+last_careunit     0
+intime            0
+outtime           0
+los               0
+  Data types  :
+subject_id          int64
+hadm_id             int64
+stay_id             int64
+first_careunit        str
+last_careunit         str
+intime                str
+outtime               str
+los               float64
+  Sample (3 rows):
+   subject_id   hadm_id   stay_id                                   first_careunit       last_careunit               intime              outtime       los
+0    10018328  23786647  31269608                                   Neuro Stepdown      Neuro Stepdown  2154-04-24 23:03:44  2154-05-02 15:55:21  7.702512
+1    10020187  24104168  37509585  Neuro Surgical Intensive Care Unit (Neuro SICU)      Neuro Stepdown  2169-01-15 04:56:00  2169-01-20 15:47:50  5.452662
+2    10020187  26842957  32554129                               Neuro Intermediate  Neuro Intermediate  2170-02-24 18:18:46  2170-02-25 15:15:26  0.872685
+------------------------------------------------------------
+FILE: patients.csv
+  Full path   : C:\Users\Samsunh\Desktop\Amity University\IHRI\Project 1\mimic-iv-clinical-database-demo-2.2\hosp\patients.csv
+  Size        : 3.5 KB
+  Rows        : 100
+  Columns (6): ['subject_id', 'gender', 'anchor_age', 'anchor_year', 'anchor_year_group', 'dod']
+  Null counts :
+subject_id            0
+gender                0
+anchor_age            0
+anchor_year           0
+anchor_year_group     0
+dod                  69
+  Data types  :
+subject_id           int64
+gender                 str
+anchor_age           int64
+anchor_year          int64
+anchor_year_group      str
+dod                    str
+  Sample (3 rows):
+   subject_id gender  anchor_age  anchor_year anchor_year_group         dod
+0    10014729      F          21         2125       2011 - 2013         NaN
+1    10003400      F          72         2134       2011 - 2013  2137-09-02
+2    10002428      F          80         2155       2011 - 2013         NaN
+
+
+[SUMMARY] All Other CSVs Found:
+  admissions.csv                            columns=['subject_id', 'hadm_id', 'admittime', 'dischtime', 'deathtime', 'admission_type', 'admit_provider_id', 'admission_location', 'discharge_location', 'insurance', 'language', 'marital_status', 'race', 'edregtime', 'edouttime', 'hospital_expire_flag']
+  chartevents.csv                           columns=['subject_id', 'hadm_id', 'stay_id', 'caregiver_id', 'charttime', 'storetime', 'itemid', 'value', 'valuenum', 'valueuom', 'warning']
+  d_hcpcs.csv                               columns=['code', 'category', 'long_description', 'short_description']
+  d_icd_diagnoses.csv                       columns=['icd_code', 'icd_version', 'long_title']
+  d_icd_procedures.csv                      columns=['icd_code', 'icd_version', 'long_title']
+  d_items.csv                               columns=['itemid', 'label', 'abbreviation', 'linksto', 'category', 'unitname', 'param_type', 'lownormalvalue', 'highnormalvalue']
+  d_labitems.csv                            columns=['itemid', 'label', 'fluid', 'category']
+  datetimeevents.csv                        columns=['subject_id', 'hadm_id', 'stay_id', 'caregiver_id', 'charttime', 'storetime', 'itemid', 'value', 'valueuom', 'warning']
+  demo_subject_id.csv                       columns=['subject_id']
+  diagnoses_icd.csv                         columns=['subject_id', 'hadm_id', 'seq_num', 'icd_code', 'icd_version']
+  drgcodes.csv                              columns=['subject_id', 'hadm_id', 'drg_type', 'drg_code', 'description', 'drg_severity', 'drg_mortality']
+  emar.csv                                  columns=['subject_id', 'hadm_id', 'emar_id', 'emar_seq', 'poe_id', 'pharmacy_id', 'enter_provider_id', 'charttime', 'medication', 'event_txt', 'scheduletime', 'storetime']
+  emar_detail.csv                           columns=['subject_id', 'emar_id', 'emar_seq', 'parent_field_ordinal', 'administration_type', 'pharmacy_id', 'barcode_type', 'reason_for_no_barcode', 'complete_dose_not_given', 'dose_due', 'dose_due_unit', 'dose_given', 'dose_given_unit', 'will_remainder_of_dose_be_given', 'product_amount_given', 'product_unit', 'product_code', 'product_description', 'product_description_other', 'prior_infusion_rate', 'infusion_rate', 'infusion_rate_adjustment', 'infusion_rate_adjustment_amount', 'infusion_rate_unit', 'route', 'infusion_complete', 'completion_interval', 'new_iv_bag_hung', 'continued_infusion_in_other_location', 'restart_interval', 'side', 'site', 'non_formulary_visual_verification']
+  hcpcsevents.csv                           columns=['subject_id', 'hadm_id', 'chartdate', 'hcpcs_cd', 'seq_num', 'short_description']
+  ingredientevents.csv                      columns=['subject_id', 'hadm_id', 'stay_id', 'caregiver_id', 'starttime', 'endtime', 'storetime', 'itemid', 'amount', 'amountuom', 'rate', 'rateuom', 'orderid', 'linkorderid', 'statusdescription', 'originalamount', 'originalrate']
+  labevents.csv                             columns=['labevent_id', 'subject_id', 'hadm_id', 'specimen_id', 'itemid', 'order_provider_id', 'charttime', 'storetime', 'value', 'valuenum', 'valueuom', 'ref_range_lower', 'ref_range_upper', 'flag', 'priority', 'comments']
+  microbiologyevents.csv                    columns=['microevent_id', 'subject_id', 'hadm_id', 'micro_specimen_id', 'order_provider_id', 'chartdate', 'charttime', 'spec_itemid', 'spec_type_desc', 'test_seq', 'storedate', 'storetime', 'test_itemid', 'test_name', 'org_itemid', 'org_name', 'isolate_num', 'quantity', 'ab_itemid', 'ab_name', 'dilution_text', 'dilution_comparison', 'dilution_value', 'interpretation', 'comments']
+  omr.csv                                   columns=['subject_id', 'chartdate', 'seq_num', 'result_name', 'result_value']
+  outputevents.csv                          columns=['subject_id', 'hadm_id', 'stay_id', 'caregiver_id', 'charttime', 'storetime', 'itemid', 'value', 'valueuom']
+  pharmacy.csv                              columns=['subject_id', 'hadm_id', 'pharmacy_id', 'poe_id', 'starttime', 'stoptime', 'medication', 'proc_type', 'status', 'entertime', 'verifiedtime', 'route', 'frequency', 'disp_sched', 'infusion_type', 'sliding_scale', 'lockout_interval', 'basal_rate', 'one_hr_max', 'doses_per_24_hrs', 'duration', 'duration_interval', 'expiration_value', 'expiration_unit', 'expirationdate', 'dispensation', 'fill_quantity']
+  poe.csv                                   columns=['poe_id', 'poe_seq', 'subject_id', 'hadm_id', 'ordertime', 'order_type', 'order_subtype', 'transaction_type', 'discontinue_of_poe_id', 'discontinued_by_poe_id', 'order_provider_id', 'order_status']
+  poe_detail.csv                            columns=['poe_id', 'poe_seq', 'subject_id', 'field_name', 'field_value']
+  procedureevents.csv                       columns=['subject_id', 'hadm_id', 'stay_id', 'caregiver_id', 'starttime', 'endtime', 'storetime', 'itemid', 'value', 'valueuom', 'location', 'locationcategory', 'orderid', 'linkorderid', 'ordercategoryname', 'ordercategorydescription', 'patientweight', 'isopenbag', 'continueinnextdept', 'statusdescription', 'ORIGINALAMOUNT', 'ORIGINALRATE']
+  procedures_icd.csv                        columns=['subject_id', 'hadm_id', 'seq_num', 'chartdate', 'icd_code', 'icd_version']
+  provider.csv                              columns=['provider_id']
+  services.csv                              columns=['subject_id', 'hadm_id', 'transfertime', 'prev_service', 'curr_service']
+  transfers.csv                             columns=['subject_id', 'hadm_id', 'transfer_id', 'eventtype', 'careunit', 'intime', 'outtime']

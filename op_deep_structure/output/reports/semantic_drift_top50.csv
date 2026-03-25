@@ -1,0 +1,51 @@
+Caregiver_Role,Protocol,drift_score,Order_Time,Execution_Time
+Caregiver,Heparin,1440.0,2185-01-17 20:00:00,2185-01-18 20:00:00
+Caregiver,NORepinephrine,1440.0,2185-01-17 20:00:00,2185-01-18 20:00:00
+Caregiver,5% Dextrose,1440.0,2185-01-17 20:00:00,2185-01-18 20:00:00
+Caregiver,0.9% Sodium Chloride,1440.0,2185-01-17 20:00:00,2185-01-18 20:00:00
+Caregiver,Vasopressin,1440.0,2185-01-17 20:00:00,2185-01-18 20:00:00
+Caregiver,Influenza Vaccine Quadrivalent,1440.0,2185-01-17 20:00:00,2185-01-18 20:00:00
+Caregiver,NORepinephrine,1440.0,2185-01-17 20:00:00,2185-01-18 20:00:00
+Caregiver,PHENYLEPHrine,1440.0,2185-01-17 20:00:00,2185-01-18 20:00:00
+Caregiver,5% Dextrose,1440.0,2185-01-17 20:00:00,2185-01-18 20:00:00
+Caregiver,5% Dextrose,1440.0,2185-01-17 20:00:00,2185-01-18 20:00:00
+Caregiver,Vasopressin,1440.0,2185-01-17 20:00:00,2185-01-18 20:00:00
+Caregiver,0.9% Sodium Chloride,1440.0,2185-01-17 20:00:00,2185-01-18 20:00:00
+Caregiver,Heparin Sodium,1440.0,2135-01-15 19:00:00,2135-01-16 19:00:00
+Caregiver,Albumin 5% (25g / 500mL),1440.0,2135-01-14 19:00:00,2135-01-15 19:00:00
+Caregiver,0.9% Sodium Chloride,1440.0,2166-08-22 07:00:00,2166-08-23 07:00:00
+Caregiver,0.9% Sodium Chloride,1440.0,2166-08-22 07:00:00,2166-08-23 07:00:00
+Caregiver,Calcium Gluconate,1440.0,2185-01-17 20:00:00,2185-01-18 20:00:00
+Caregiver,Heparin,1440.0,2135-01-15 19:00:00,2135-01-16 19:00:00
+Caregiver,Influenza Vaccine Quadrivalent,1440.0,2185-01-17 20:00:00,2185-01-18 20:00:00
+Caregiver,Vancomycin,1440.0,2166-08-22 10:00:00,2166-08-23 10:00:00
+Caregiver,Heparin,1440.0,2185-01-17 20:00:00,2185-01-18 20:00:00
+Caregiver,Acyclovir,1440.0,2166-08-22 10:00:00,2166-08-23 10:00:00
+Caregiver,Heparin,1440.0,2135-01-15 19:00:00,2135-01-16 19:00:00
+Caregiver,Albumin 5% (25g / 500mL),1440.0,2135-01-14 19:00:00,2135-01-15 19:00:00
+Caregiver,5% Dextrose,1440.0,2135-01-15 19:00:00,2135-01-16 19:00:00
+Caregiver,5% Dextrose,1440.0,2135-01-15 19:00:00,2135-01-16 19:00:00
+Caregiver,5% Dextrose (EXCEL BAG),1440.0,2135-01-15 06:00:00,2135-01-16 06:00:00
+Caregiver,Amiodarone,1440.0,2135-01-15 06:00:00,2135-01-16 06:00:00
+Caregiver,0.9% Sodium Chloride (Mini Bag Plus),1440.0,2166-08-22 10:00:00,2166-08-23 10:00:00
+Caregiver,Amiodarone,1440.0,2135-01-15 06:00:00,2135-01-16 06:00:00
+Caregiver,0.9% Sodium Chloride,1440.0,2166-08-22 07:00:00,2166-08-23 07:00:00
+Caregiver,Ampicillin Sodium,1440.0,2166-08-22 10:00:00,2166-08-23 10:00:00
+Caregiver,0.9% Sodium Chloride (Mini Bag Plus),1440.0,2166-08-22 10:00:00,2166-08-23 10:00:00
+Caregiver,Vancomycin,1440.0,2166-08-22 10:00:00,2166-08-23 10:00:00
+Caregiver,Iso-Osmotic Dextrose,1440.0,2166-08-22 10:00:00,2166-08-23 10:00:00
+Caregiver,0.9% Sodium Chloride,1440.0,2166-08-22 07:00:00,2166-08-23 07:00:00
+Caregiver,Ampicillin Sodium,1440.0,2166-08-22 10:00:00,2166-08-23 10:00:00
+Caregiver,0.9% Sodium Chloride,1440.0,2166-08-22 07:00:00,2166-08-23 07:00:00
+Caregiver,5% Dextrose,1440.0,2166-08-22 10:00:00,2166-08-23 10:00:00
+Caregiver,0.9% Sodium Chloride (Mini Bag Plus),1440.0,2166-08-22 10:00:00,2166-08-23 10:00:00
+Caregiver,CefePIME,1440.0,2166-08-22 10:00:00,2166-08-23 10:00:00
+Caregiver,Iso-Osmotic Dextrose,1440.0,2166-08-22 10:00:00,2166-08-23 10:00:00
+Caregiver,0.9% Sodium Chloride (Mini Bag Plus),1440.0,2166-08-22 10:00:00,2166-08-23 10:00:00
+Caregiver,5% Dextrose,1440.0,2166-08-22 10:00:00,2166-08-23 10:00:00
+Caregiver,Acyclovir,1440.0,2166-08-22 10:00:00,2166-08-23 10:00:00
+Caregiver,CefePIME,1440.0,2166-08-22 10:00:00,2166-08-23 10:00:00
+Caregiver,Heparin Sodium,1440.0,2135-01-15 19:00:00,2135-01-16 19:00:00
+Caregiver,Readi-Cat 2 (Barium Sulfate 2% Suspension),1440.0,2201-12-12 12:00:00,2201-12-13 12:00:00
+Caregiver,0.9% Sodium Chloride,1440.0,2166-08-22 07:00:00,2166-08-23 07:00:00
+Caregiver,0.9% Sodium Chloride,1440.0,2185-01-17 20:00:00,2185-01-18 20:00:00
